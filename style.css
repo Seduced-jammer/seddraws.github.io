@@ -1,0 +1,134 @@
+/*Basics*/
+
+body {
+  background-color: #22031F;
+  color: #E0D2C3;
+}
+
+a {
+  color: #22031F;
+}
+
+h1 {
+  size: 30px;
+  text-align: center;
+}
+
+h2 {
+  text-align: center;
+}
+
+p {
+  size: 18px;
+}
+
+main {
+  background-color: #DE6449;
+  padding: 30px;
+  height: 100%;
+  margin: 5% 30%;
+}
+
+/*Comic Section*/
+
+.container {
+  display: grid;
+  grid-template-columns: 30% 40% 30%;
+  max-height: 15%;
+}
+
+.left {
+  grid-column: 1 / span 2;
+  padding: 5px;
+}
+
+.left a:visited {
+  color: #E0D2C3;
+}
+
+.right {
+  grid-column: 2 / span 2;
+  padding: 10px;
+}
+
+.right a:visited {
+  color: #E0D2C3;
+}
+
+.title-card img {
+  max-width: 100%;
+}
+
+/*Art Section*/
+
+.art-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  max-height: 15%;
+}
+
+.art-container img {
+  max-height: 15%;
+}
+
+/*Art Section*/
+
+iframe {
+  height: 500px;
+  width: 500px;
+}
+
+/* Navbar */
+
+nav{
+  background-color: #DE6449;
+  overflow: hidden;
+  position: fixed;
+  bottom: 0;
+  height: 64px;
+  width: 39%;
+  margin: 0% 30%; 
+}
+
+nav a{
+  float: left;
+  color: #E0D2C3;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+nav a:hover{
+  background-color: #7D8DBB;
+  color: #3757AA;
+}
+
+nav a.active{
+  background-color: #3757AA;
+  color: #7D8DBB
+}
+
+nav ul {
+  list-style: none;
+}
+
+/* Smaller Screens */
+
+@media screen and (max-width: 700px) {
+  main {
+    margin: 5% 0%;
+  }
+
+  nav {
+    margin: 0%;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  iframe {
+    height: 300px;
+    width: 300px;
+  }
+}
